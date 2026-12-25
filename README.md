@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hey folks, I'm JSGallagher277 🔧
 
-<!--
-**JSGallagher277/JSGallagher277** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Runs on caffeine and curiosity. Open-source maintainer.
 
-Here are some ideas to get you started:
+> Hey all! Reading about CS history | Creative coder | Java & Kotlin | open source 📝
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Python, Go & Rust` · `Kotlin` · `Python` · `Java & Kotlin` · `Bash` · `Elixir`
+
+### What I'm up to
+
+- 📚 Learning Zig and Kotlin
+- 📍 Around Minneapolis, United States
+
+### Who am I
+
+- 💬 Ask me about Python
+- 🌱 Learning Thai and Lithuanian
+- 📍 Based in Minneapolis, United States
+- 🎯 Interested in APIs and web performance
+
+---
+
+_Talk is cheap. Show me the code. — Linus Torvalds_
